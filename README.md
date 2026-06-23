@@ -14,7 +14,7 @@
 
 A modern, multi-threaded desktop application designed to take the friction out of managing Windows network hardware. Operate in **Staging Mode** to craft multi-adapter profile batches, or flip on **Live Mode** to use the dashboard as an instant hardware light-switch.
 
-![Dashboard Preview](<Screenshot_Placeholder.png>)
+![alt text](<Screenshot 2026-06-23 164956.png>)
 
 ## 🚀 How to Use
 
