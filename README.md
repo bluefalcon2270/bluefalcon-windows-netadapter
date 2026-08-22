@@ -2,77 +2,64 @@
 
 # 🦅 BlueFalcon Network Adapter
 
-**A professional Windows desktop utility to profile, manage, and instantly toggle network interfaces.**
+**A beautifully styled, high-performance Windows desktop application to safely enable, disable, and manage your network adapters.**
 
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-[![Version](https://img.shields.io/badge/Version-v9.3-007AFF?style=for-the-badge)](https://github.com/bluefalcon2270/bluefalcon-network-adapter/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+[![Version](https://img.shields.io/badge/Version-v9.5-007AFF?style=for-the-badge)](#)
+[![Language](https://img.shields.io/badge/Written%20in-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BlueFalcon2270)
 
-<br />
 </div>
 
-A modern, multi-threaded desktop application designed to take the friction out of managing Windows network hardware. Operate in **Staging Mode** to craft multi-adapter profile batches, or flip on **Live Mode** to use the dashboard as an instant hardware light-switch.
+<br>
 
-![alt text](<Screenshot 2026-06-23 164956.png>)
+## 📖 About
+Stop fighting through legacy Windows Control Panel menus. This application gives you a native, one-click dashboard to toggle network adapters instantly. It auto-elevates to Administrator silently and operates flawlessly via deep PowerShell integration.
+
+<br>
+
+## 📸 Screenshot
+![Screenshot](<Screenshot 2026-06-23 164956.png>)
+
+<br>
 
 ## 🚀 How to Use
-
-**Step 1: Download**
-* Navigate to the **Releases** section on the right side of this repository.
-* Download the compiled `BlueFalcon_Network_Adapter_v9.3.exe`. No installation is required.
-
-**Step 2: First Launch**
-* Place the `.exe` inside a dedicated folder anywhere on your computer.
-* Double-click to run. Windows User Account Control (UAC) will automatically request **Administrator privileges** *(strictly required by the Windows OS Kernel to manipulate physical network controllers)*.
-
-**Step 3: Choose your Workflow**
-* **Batch Profiles (Default):** Leave *Live Apply* OFF. Set your switches to `Enable`/`Ignore`/`Disable`, hit **`➕`** to save the setup as a profile, and click **Apply Profile** to trigger them all at once.
-* **Live Mode:** Toggle **`⚡ Live Apply`** to ON. The master apply button will lock out; clicking any adapter's segmented switch will now instantly alter that hardware's live Windows routing on the fly.
+1. **Download:** Go to the **[Releases](../../releases/latest)** tab and download the latest executable.
+2. **Run:** Double-click the downloaded `.exe` file (auto-requests Admin rights to manage network devices).
+3. **Enjoy:** Click the toggle switches to instantly enable or disable any network interface.
 
 <br>
 
-## 🌟 Architecture & Features
-
-Built on a modular **Model-View-Controller** design pattern to separate the Win32 API logic from the CustomTkinter rendering engine:
-
-* `main.py`: Entry point launcher, UAC elevation check, and Taskbar AppUserModelID injection.
-* `core.py`: PowerShell sub-process routing, JSON state persistence, and OS hardware polling.
-* `gui.py`: Optimistic UI rendering, grid math, Tabview modals, and thread-safe Toast triggers.
+## ✨ Features
+- **One-Click Toggles:** Bypass the multi-step Windows Control Panel entirely.
+- **Deep Integration:** Built using native PowerShell APIs to ensure safe network state changes.
+- **Auto Elevation:** Automatically secures Administrator privileges on startup without command-line flags.
 
 <br>
 
-## 💻 For Developers
-
-Ensure you are running **Python 3.10+** on Windows.
-
-1. **Clone the repository:**
-```cmd
-   git clone [https://github.com/bluefalcon2270/bluefalcon-network-adapter.git](https://github.com/bluefalcon2270/bluefalcon-network-adapter.git)
-   cd bluefalcon-network-adapter
-   ```
-
-2. **Install dependencies:**
-```cmd
-   pip install -r requirements.txt
-   ```
-
-3. **Launch Suite:**
-```cmd
-   python main.py
-   ```
-
-### PyInstaller Compilation (.exe)
-
-When packing a multi-file Python project, point PyInstaller **strictly at the entry point**. It will analyze the AST and swallow `core.py` and `gui.py` automatically:
-
-```cmd
-pyinstaller --noconsole --onefile --icon="icon.ico" --add-data "icon.ico;." --name "BlueFalcon_Network_Adapter_v9.3" "main.py"
-```
+## 💻 Supported Systems
+| Operating System | Compatibility |
+| :--- | :---: |
+| **Windows 10** | ✅ |
+| **Windows 11** | ✅ |
 
 <br>
 
-## ✅ Supported Systems
+## 📺 Video Tutorial
+*(A video tutorial is coming soon! Check back later for a link to the YouTube walkthrough.)*
 
-* **Windows 11:** Fully Supported (x64 / ARM64 via native OS emulation)
-* **Windows 10:** Fully Supported (Requires native PowerShell 5.1+)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BlueFalcon2270)
+
+<br>
+
+## ☕ Support & Donate
+If you find this tool helpful and want to support its continued development, consider buying me a coffee or donating via crypto!
+
+- **Gram on ton:** `UQAQ1fZyX_EAcz0Q5z7sEfQxE0SCrVfycq5spWz0OQIOtrJl`
+- **Solana:** `CRrd7ABM8ZMLNDPvo6Jkq354FpqoUFcNmuN74ztCUcM1`
+- **Ethereum:** `0x1ec913bb2a65968945103da1734e987a9d1926d8`
+
+---
+<div align="center">
+<i>Created by BlueFalcon</i>
+</div>

@@ -1,6 +1,6 @@
 # ==========================================
 # BlueFalcon Network Adapter - GUI Engine
-# Version: 9.3
+# Version: 9.5
 # Developer: BlueFalcon
 # ==========================================
 
@@ -22,7 +22,7 @@ FONT_APPLY = ("Segoe UI", 14, "bold")
 class BlueAdapterApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("BlueFalcon Network Adapter v9.3")
+        self.root.title("BlueFalcon Network Adapter v9.5")
         self.root.geometry("920x850")
         self.root.minsize(800, 700)
         
@@ -56,8 +56,8 @@ class BlueAdapterApp:
         title_frame.pack(side="left")
 
         ctk.CTkLabel(title_frame, text="🌐", font=("Segoe UI", 26)).pack(side="left", padx=(0, 8))
-        ctk.CTkLabel(title_frame, text="BlueFalcon Adapter", font=("Segoe UI", 22, "bold"), text_color="#007AFF").pack(side="left", padx=(0, 6))
-        ctk.CTkLabel(title_frame, text="v9.3", font=("Segoe UI", 14, "bold"), text_color="#8E8E93").pack(side="left", pady=(6, 0)) 
+        ctk.CTkLabel(title_frame, text="BlueFalcon Network Adapter", font=("Segoe UI", 22, "bold"), text_color="#007AFF").pack(side="left", padx=(0, 6))
+        ctk.CTkLabel(title_frame, text="v9.5", font=("Segoe UI", 14, "bold"), text_color="#8E8E93").pack(side="left", pady=(6, 0)) 
 
         # Consolidated Preferences Button
         btn_prefs = ctk.CTkButton(header_frame, text="⚙ Preferences", command=self.open_preferences, fg_color="transparent", hover_color="#374151", border_width=1, border_color="#4B5563", width=110, font=FONT_BODY)
@@ -233,8 +233,8 @@ class BlueAdapterApp:
         ctk.CTkButton(tab_gen, text="Save Settings", command=save_prefs, fg_color="#007AFF", width=160).pack(pady=(10, 0))
 
         # --- About Tab ---
-        ctk.CTkLabel(tab_abt, text="BlueFalcon Adapter", font=("Segoe UI", 20, "bold"), text_color="#007AFF").pack(pady=(15, 2))
-        ctk.CTkLabel(tab_abt, text="Version 9.3 (MVC Build)", font=FONT_SMALL, text_color="gray").pack()
+        ctk.CTkLabel(tab_abt, text="BlueFalcon Network Adapter", font=("Segoe UI", 20, "bold"), text_color="#007AFF").pack(pady=(15, 2))
+        ctk.CTkLabel(tab_abt, text="Version 9.5 (MVC Build)", font=FONT_SMALL, text_color="gray").pack()
 
         ctk.CTkLabel(tab_abt, text="Developed by BlueFalcon\nbluefalcon2270@gmail.com", justify="center", font=FONT_BODY).pack(pady=12)
 
@@ -312,6 +312,8 @@ class BlueAdapterApp:
     def _create_dialog_window(self, title, size="350x200"):
         win = ctk.CTkToplevel(self.root)
         win.title(title)
+        try: win.after(200, lambda: win.iconbitmap(resource_path("icon.ico")))
+        except Exception: pass
         win.geometry(size)
         win.attributes("-topmost", True)
         win.resizable(False, False)
@@ -360,11 +362,12 @@ class BlueAdapterApp:
         self.mini_window = ctk.CTkToplevel(self.root)
         self.mini_window.title("Mini")
         self.mini_window.geometry("300x160")
-        self.mini_window.attributes("-topmost", True)
         self.mini_window.resizable(False, False)
+        self.mini_window.attributes("-topmost", True)
         self.mini_window.protocol("WM_DELETE_WINDOW", self.close_entire_app)
-        try: self.mini_window.iconbitmap(resource_path("icon.ico"))
-        except: pass
+        
+        try: self.mini_window.after(200, lambda: self.mini_window.iconbitmap(resource_path("icon.ico")))
+        except Exception: pass
 
         mf = ctk.CTkFrame(self.mini_window, corner_radius=15)
         mf.pack(fill="both", expand=True, padx=10, pady=10)

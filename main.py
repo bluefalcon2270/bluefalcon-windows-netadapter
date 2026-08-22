@@ -13,7 +13,7 @@ from gui import BlueAdapterApp
 if __name__ == "__main__":
     # 1. Inject Taskbar AppUserModelID to force Windows out of "python.exe" default grouping
     try:
-        myappid = 'bluefalcon.networkadapter.v9.3'
+        myappid = 'bluefalcon.networkadapter.v9.5'
         ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(myappid)
     except:
         pass
