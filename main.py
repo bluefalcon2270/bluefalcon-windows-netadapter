@@ -1,6 +1,6 @@
 # ==========================================
-# BlueFalcon Network Adapter - OS Entry
-# Version: 9.3
+# BlueFalcon Windows NetAdapter - OS Entry
+# Version: 9.6
 # Developer: BlueFalcon
 # ==========================================
 

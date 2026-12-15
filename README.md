@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🦅 BlueFalcon Network Adapter
+# 🦅 BlueFalcon Windows NetAdapter
 
 **A beautifully styled, high-performance Windows desktop application to safely enable, disable, and manage your network adapters.**
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-[![Version](https://img.shields.io/badge/Version-v9.5-007AFF?style=for-the-badge)](#)
+![Version](https://img.shields.io/badge/Version-v9.6-007AFF?style=flat-square)
 [![Language](https://img.shields.io/badge/Written%20in-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 

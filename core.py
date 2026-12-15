@@ -1,6 +1,6 @@
 # ==========================================
-# BlueFalcon Network Adapter - Core Backend
-# Version: 9.3
+# BlueFalcon Windows NetAdapter - Core Backend
+# Version: 9.6
 # Developer: BlueFalcon
 # ==========================================
 

@@ -1,8 +1,13 @@
 # Changelog
 
-All notable changes to **BlueFalcon Network Adapter** will be documented in this file.
+All notable changes to **BlueFalcon Windows NetAdapter** will be documented in this file.
 
 > **Note:** Detailed changelog tracking begins from v9.3. Previous history tracked via release filenames.
+
+## [v9.6] - 2026-12-15
+### Changed
+- Renamed project from **BlueFalcon Network Adapter** to **BlueFalcon Windows NetAdapter** (`bluefalcon-windows-netadapter`) to standardize the BlueFalcon Windows suite naming.
+- Updated window titles, About dialog repository link, README badge, build script, and PyInstaller `.spec` file.
 
 ## [v9.5] - 2026-08-23
 ### Fixed
