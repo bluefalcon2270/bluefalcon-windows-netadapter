@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='BlueFalcon_Windows_NetAdapter_v9.6',
+    name='BlueFalcon_Windows_NetAdapter_v9.7',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

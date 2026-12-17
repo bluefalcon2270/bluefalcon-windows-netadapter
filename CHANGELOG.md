@@ -4,6 +4,13 @@ All notable changes to **BlueFalcon Windows NetAdapter** will be documented in t
 
 > **Note:** Detailed changelog tracking begins from v9.3. Previous history tracked via release filenames.
 
+## [v9.7] - 2026-12-17
+### Added
+- Added **Part of BlueFalcon Windows Suite** README badge linking to `bluefalcon-windows-suite`.
+### Changed
+- Updated `.agents/AGENTS.md` to reference the new `d:\Dev\Github\BlueFalcon\00- Project Rules\AGENTS.md` path.
+- Bumped version to `v9.7` across source files, `build.bat`, PyInstaller `.spec`, and README badge.
+
 ## [v9.6] - 2026-12-15
 ### Changed
 - Renamed project from **BlueFalcon Network Adapter** to **BlueFalcon Windows NetAdapter** (`bluefalcon-windows-netadapter`) to standardize the BlueFalcon Windows suite naming.

@@ -1,6 +1,6 @@
 # ==========================================
 # BlueFalcon Windows NetAdapter - GUI Engine
-# Version: 9.6
+# Version: 9.7
 # Developer: BlueFalcon
 # ==========================================
 
@@ -22,7 +22,7 @@ FONT_APPLY = ("Segoe UI", 14, "bold")
 class BlueAdapterApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("BlueFalcon Windows NetAdapter v9.6")
+        self.root.title("BlueFalcon Windows NetAdapter v9.7")
         self.root.geometry("920x850")
         self.root.minsize(800, 700)
         
@@ -57,7 +57,7 @@ class BlueAdapterApp:
 
         ctk.CTkLabel(title_frame, text="🌐", font=("Segoe UI", 26)).pack(side="left", padx=(0, 8))
         ctk.CTkLabel(title_frame, text="BlueFalcon Windows NetAdapter", font=("Segoe UI", 22, "bold"), text_color="#007AFF").pack(side="left", padx=(0, 6))
-        ctk.CTkLabel(title_frame, text="v9.6", font=("Segoe UI", 14, "bold"), text_color="#8E8E93").pack(side="left", pady=(6, 0)) 
+        ctk.CTkLabel(title_frame, text="v9.7", font=("Segoe UI", 14, "bold"), text_color="#8E8E93").pack(side="left", pady=(6, 0)) 
 
         # Consolidated Preferences Button
         btn_prefs = ctk.CTkButton(header_frame, text="⚙ Preferences", command=self.open_preferences, fg_color="transparent", hover_color="#374151", border_width=1, border_color="#4B5563", width=110, font=FONT_BODY)
@@ -234,7 +234,7 @@ class BlueAdapterApp:
 
         # --- About Tab ---
         ctk.CTkLabel(tab_abt, text="BlueFalcon Windows NetAdapter", font=("Segoe UI", 20, "bold"), text_color="#007AFF").pack(pady=(15, 2))
-        ctk.CTkLabel(tab_abt, text="Version 9.6 (MVC Build)", font=FONT_SMALL, text_color="gray").pack()
+        ctk.CTkLabel(tab_abt, text="Version 9.7 (MVC Build)", font=FONT_SMALL, text_color="gray").pack()
 
         ctk.CTkLabel(tab_abt, text="Developed by BlueFalcon\nbluefalcon2270@gmail.com", justify="center", font=FONT_BODY).pack(pady=12)
 

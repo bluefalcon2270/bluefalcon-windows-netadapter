@@ -5,7 +5,8 @@
 **A beautifully styled, high-performance Windows desktop application to safely enable, disable, and manage your network adapters.**
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Version](https://img.shields.io/badge/Version-v9.6-007AFF?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v9.7-007AFF?style=flat-square)
+[![Suite](https://img.shields.io/badge/Part%20of-BlueFalcon%20Windows%20Suite-0ea5e9?style=flat-square)](https://github.com/bluefalcon2270/bluefalcon-windows-suite)
 [![Language](https://img.shields.io/badge/Written%20in-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
